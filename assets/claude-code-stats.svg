@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="382" viewBox="0 0 880 382" role="img" aria-label="Claude Code usage: 1402 sessions, 232620 messages, 117.4M tokens, 121 active days, 72 day current streak, top model Opus 5.5">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="382" viewBox="0 0 880 382" role="img" aria-label="Claude Code usage: 1337 sessions, 237012 messages, 126.6M tokens, 123 active days, 1 day current streak, top model Opus 5.5">
   <style>
     .bg   { fill:#161b22; stroke:#30363d; stroke-width:1; }
     .tile { fill:#1c2128; stroke:#30363d; stroke-width:1; }
@@ -19,22 +19,22 @@
   <g>
     <rect class="tile" x="24.5" y="62.5" width="196" height="76" rx="8"/>
     <text class="lbl" x="42" y="88">Sessions</text>
-    <text class="val" x="42" y="120">1,402</text>
+    <text class="val" x="42" y="120">1,337</text>
     <rect class="tile" x="236.5" y="62.5" width="196" height="76" rx="8"/>
     <text class="lbl" x="254" y="88">Messages</text>
-    <text class="val" x="254" y="120">232,620</text>
+    <text class="val" x="254" y="120">237,012</text>
     <rect class="tile" x="448.5" y="62.5" width="196" height="76" rx="8"/>
     <text class="lbl" x="466" y="88">Tokens (in + out)</text>
-    <text class="val" x="466" y="120">117.4M</text>
+    <text class="val" x="466" y="120">126.6M</text>
     <rect class="tile" x="660.5" y="62.5" width="196" height="76" rx="8"/>
     <text class="lbl" x="678" y="88">Active days</text>
-    <text class="val" x="678" y="120">121</text>
+    <text class="val" x="678" y="120">123</text>
     <rect class="tile" x="24.5" y="154.5" width="196" height="76" rx="8"/>
     <text class="lbl" x="42" y="180">Current streak</text>
-    <text class="val" x="42" y="212">72d</text>
+    <text class="val" x="42" y="212">1d</text>
     <rect class="tile" x="236.5" y="154.5" width="196" height="76" rx="8"/>
     <text class="lbl" x="254" y="180">Longest streak</text>
-    <text class="val" x="254" y="212">72d</text>
+    <text class="val" x="254" y="212">73d</text>
     <rect class="tile" x="448.5" y="154.5" width="196" height="76" rx="8"/>
     <text class="lbl" x="466" y="180">Peak hour</text>
     <text class="val" x="466" y="212">2 PM</text>
@@ -102,9 +102,9 @@
     <rect x="136" y="346" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-01 &#8212; 1573 messages</title></rect>
     <rect x="152" y="250" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-02 &#8212; 2200 messages</title></rect>
     <rect x="152" y="266" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-03 &#8212; 206 messages</title></rect>
-    <rect x="152" y="282" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-04 &#8212; 419 messages</title></rect>
-    <rect x="152" y="298" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-05 &#8212; 1303 messages</title></rect>
-    <rect x="152" y="314" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-06 &#8212; 909 messages</title></rect>
+    <rect x="152" y="282" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-04 &#8212; 384 messages</title></rect>
+    <rect x="152" y="298" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-05 &#8212; 1118 messages</title></rect>
+    <rect x="152" y="314" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-06 &#8212; 807 messages</title></rect>
     <rect x="152" y="330" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-07 &#8212; 558 messages</title></rect>
     <rect x="152" y="346" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-08 &#8212; 1009 messages</title></rect>
     <rect x="168" y="250" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-09 &#8212; 2014 messages</title></rect>
@@ -128,10 +128,10 @@
     <rect x="200" y="314" width="13" height="13" rx="3" fill="#26a641"><title>2026-11-27 &#8212; 5260 messages</title></rect>
     <rect x="200" y="330" width="13" height="13" rx="3" fill="#0e4429"><title>2026-11-28 &#8212; 1164 messages</title></rect>
     <rect x="200" y="346" width="13" height="13" rx="3" fill="#26a641"><title>2026-11-29 &#8212; 5921 messages</title></rect>
-    <rect x="216" y="250" width="13" height="13" rx="3" fill="#26a641"><title>2026-11-30 &#8212; 5919 messages</title></rect>
-    <rect x="216" y="266" width="13" height="13" rx="3" fill="#006d32"><title>2026-12-01 &#8212; 4686 messages</title></rect>
-    <rect x="216" y="282" width="13" height="13" rx="3" fill="#26a641"><title>2026-12-02 &#8212; 7555 messages</title></rect>
-    <rect x="216" y="298" width="13" height="13" rx="3" fill="#26a641"><title>2026-12-03 &#8212; 7148 messages</title></rect>
+    <rect x="216" y="250" width="13" height="13" rx="3" fill="#26a641"><title>2026-11-30 &#8212; 5603 messages</title></rect>
+    <rect x="216" y="266" width="13" height="13" rx="3" fill="#006d32"><title>2026-12-01 &#8212; 4647 messages</title></rect>
+    <rect x="216" y="282" width="13" height="13" rx="3" fill="#26a641"><title>2026-12-02 &#8212; 7043 messages</title></rect>
+    <rect x="216" y="298" width="13" height="13" rx="3" fill="#26a641"><title>2026-12-03 &#8212; 6908 messages</title></rect>
     <rect x="216" y="314" width="13" height="13" rx="3" fill="#26a641"><title>2026-12-04 &#8212; 6827 messages</title></rect>
     <rect x="216" y="330" width="13" height="13" rx="3" fill="#26a641"><title>2026-12-05 &#8212; 6097 messages</title></rect>
     <rect x="216" y="346" width="13" height="13" rx="3" fill="#006d32"><title>2026-12-06 &#8212; 5015 messages</title></rect>
@@ -157,8 +157,12 @@
     <rect x="264" y="330" width="13" height="13" rx="3" fill="#006d32"><title>2026-12-26 &#8212; 3285 messages</title></rect>
     <rect x="264" y="346" width="13" height="13" rx="3" fill="#26a641"><title>2026-12-27 &#8212; 6909 messages</title></rect>
     <rect x="280" y="250" width="13" height="13" rx="3" fill="#006d32"><title>2026-12-28 &#8212; 2741 messages</title></rect>
-    <rect x="280" y="266" width="13" height="13" rx="3" fill="#0e4429"><title>2026-12-29 &#8212; 2419 messages</title></rect>
+    <rect x="280" y="266" width="13" height="13" rx="3" fill="#26a641"><title>2026-12-29 &#8212; 6362 messages</title></rect>
+    <rect x="280" y="282" width="13" height="13" rx="3" fill="#0e4429"><title>2026-12-30 &#8212; 1274 messages</title></rect>
+    <rect x="280" y="298" width="13" height="13" rx="3" fill="#1c2128"><title>2026-12-31 &#8212; 0 messages</title></rect>
+    <rect x="280" y="314" width="13" height="13" rx="3" fill="#1c2128"><title>2027-01-01 &#8212; 0 messages</title></rect>
+    <rect x="280" y="330" width="13" height="13" rx="3" fill="#0e4429"><title>2027-01-02 &#8212; 604 messages</title></rect>
   </g>
 
-  <text class="sub" x="24" y="366">Last 17 weeks of activity &#183; regenerated from local transcripts &#183; updated 29 Dec 2026, 15:57</text>
+  <text class="sub" x="24" y="366">Last 17 weeks of activity &#183; regenerated from local transcripts &#183; updated 02 Jan 2027, 20:18</text>
 </svg>
